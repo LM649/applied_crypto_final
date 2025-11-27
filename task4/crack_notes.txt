@@ -1,0 +1,15 @@
+Task 4 – Hashing and Password Cracking
+
+Original password stored in password.txt:
+- SuperSecret123
+
+SHA-256 hash stored in hashed.txt:
+- 343fcb40497549085c98ae137c137116a5c2442eb8dc0bf0cac3a3419ce05b9f
+
+Cracking method:
+- Dictionary-based attack using a small wordlist (wordlist.txt).
+- For each candidate word, SHA-256 hash was computed and compared with the target hash.
+
+Result:
+- The script crack_task4.py successfully recovered the password:
+  SuperSecret123
